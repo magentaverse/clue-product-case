@@ -1,4 +1,4 @@
-# Clue. | MVP | [Discovery brief](www.getyourclue.com)
+# [Clue.](www.getyourclue.com)| MVP |
 Product case study by Joanna Szaban · Founder & AI Product Lead
 
 Clue. is a browser extension that summarises public articles and helps readers decide what to verify. I defined the MVP, wrote requirements and acceptance criteria, coordinated external developers and led a two-week beta.

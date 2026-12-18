@@ -1,6 +1,6 @@
-# Two-week beta | What we learned
+# Two-week pilot | What we learned
 
-I recruited and onboarded beta users and used their feedback to prioritise changes. The clearest inputs for the next iteration were the need for descriptive signals in place of a number, a simpler sidebar and a way to flag an analysis. Readers also asked about mobile sharing.
+I recruited and onboarded pilot users and used their feedback to prioritise changes. The clearest inputs for the next iteration were the need for descriptive signals in place of a number, a simpler sidebar and a way to flag an analysis. Readers also asked about mobile sharing.
 
 This case study reports qualitative input and the decisions it informed. It does not report a sample size, an adoption rate, a before/after comparison or measured time savings.
 

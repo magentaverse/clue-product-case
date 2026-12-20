@@ -20,6 +20,15 @@ I led the product from concept to MVP and pilot, combining product strategy, req
 
 ---
 
+## Product Overview & Demo
+
+- [Product website](https://getyourclue.com)
+- [Watch product demo](https://drive.google.com/file/d/1OQ7El__TokvcXO8uNNYSXCra4AUFx87a/view?usp=sharing)
+- [Product one-pager — English](clue-one-pager-en.webp)
+- [Product one-pager — Polish](clue-one-pager-pl.webp)
+
+---
+
 ## The problem
 
 When I’m researching a topic across multiple browser tabs, a summary helps me decide what is worth reading. But it doesn’t tell me whether the information is reliable, how it is framed, or whether its tone and perspective align with what I’m looking for.

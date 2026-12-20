@@ -24,8 +24,8 @@ I led the product from concept to MVP and pilot, combining product strategy, req
 
 - [Product website](https://getyourclue.com)
 - [Watch product demo](https://drive.google.com/file/d/1OQ7El__TokvcXO8uNNYSXCra4AUFx87a/view?usp=sharing)
-- [Product one-pager — English](clue-one-pager-en.webp)
-- [Product one-pager — Polish](clue-one-pager-pl.webp)
+- [Product one-pager - English](clue-one-pager-en.webp)
+- [Product one-pager - Polish](clue-one-pager-pl.webp)
 
 ---
 

@@ -29,6 +29,32 @@ I led the product from concept to MVP and pilot, combining product strategy, req
 
 ---
 
+## Product metrics & delivery snapshot
+
+| Metric | Recorded outcome |
+| --- | --- |
+| **Pilot cohort** | 14 testers |
+| **Pilot duration** | Two weeks (October 2026) |
+| **MVP delivery** | 2 product surfaces: Chromium browser extension and web dashboard |
+| **Product learning** | 8 documented post-pilot decision themes (see below) |
+| **Launch stage** | Live MVP, free beta |
+
+The cohort size is founder-reported. The pilot was qualitative; the eight decision themes reflect documented product decisions and discovery priorities, not eight releases or measured improvements. No retention, conversion, time-saving, or AI accuracy uplift is claimed without verified measurement. See [Pilot Learnings](pilot-results.md) for context.
+
+### Next measurement priorities
+
+| KPI | Proposed measurement |
+| --- | --- |
+| Activation | Share of newly onboarded users completing their first successful article analysis |
+| Retention | Share of activated users returning for an analysis in the following week |
+| Workflow efficiency | Median time to complete a standard research task, compared with a baseline without Clue. |
+| AI quality | Share of sampled analyses meeting a predefined quality rubric, using human review |
+| Cost efficiency | AI processing cost per successful analysis |
+
+These KPIs define the next validation phase; no baseline or target achievement is asserted here.
+
+---
+
 ## The problem
 
 When I’m researching a topic across multiple browser tabs, a summary helps me decide what is worth reading. But it doesn’t tell me whether the information is reliable, how it is framed, or whether its tone and perspective align with what I’m looking for.

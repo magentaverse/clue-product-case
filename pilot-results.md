@@ -1,6 +1,17 @@
 
 # Two-week pilot | What we learned
 
+## Pilot snapshot (October 2026)
+
+| Metric | Recorded result |
+| --- | --- |
+| Pilot duration | Two weeks |
+| Participants | 14 testers (founder-reported cohort size) |
+| Product stage | Live MVP / free beta, Chrome extension and web dashboard |
+| Evaluation approach | Exploratory, qualitative feedback and product observations |
+
+The participant count describes the pilot cohort, not daily active users or completed sessions. No quantitative retention, conversion, time-saving, or AI accuracy result has been validated for public reporting. The decisions below are documented product learning, not measured uplift.
+
 ## Pilot objectives
 
 The two-week pilot was designed to explore how Clue. fits into everyday browsing workflows and supports more intentional engagement with online information.

@@ -35,6 +35,7 @@ I led the product from concept to MVP and pilot, combining product strategy, req
 | --- | --- |
 | **Pilot cohort** | 14 testers |
 | **Pilot duration** | Two weeks (October 2026) |
+| **Total MVP budget** | PLN 120,000 (founder-confirmed) |
 | **MVP delivery** | 2 product surfaces: Chromium browser extension and web dashboard |
 | **Product learning** | 8 documented post-pilot decision themes (see below) |
 | **Launch stage** | Live MVP, free beta |

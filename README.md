@@ -26,7 +26,7 @@ I led the product from concept to MVP and pilot, combining product strategy, req
 - [Watch product demo](https://drive.google.com/file/d/1OQ7El__TokvcXO8uNNYSXCra4AUFx87a/view?usp=sharing)
 - [Product one-pager - English](clue-one-pager-en.webp)
 - [Product one-pager - Polish](clue-one-pager-pl.webp)
-
+- [Agentic Product Management: Quality Agent](agentic-workflows/quality-agent/README.md) – from AI quality evaluation to product backlog, with human review and a reproducible Codex demo.
 ---
 
 ## Product metrics & delivery snapshot

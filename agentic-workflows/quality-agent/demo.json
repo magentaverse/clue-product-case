@@ -1,0 +1,12 @@
+{
+  "claims": {
+    "display": "Four paper moons will hang above the ticket desk.",
+    "workshop": "Kite folding is free for all visitors."
+  },
+  "topics": {"A": "Decorations", "B": "Visitor activities", "C": "Opening hours"},
+  "segments": {
+    "A": "The Lantern Loft will hang four paper moons above the ticket desk.",
+    "B": "Visitors can fold a silver kite in the courtyard. Ask the host about workshop fees.",
+    "C": "The Lantern Loft opens at noon on Saturdays."
+  }
+}
